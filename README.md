@@ -1,4 +1,5 @@
 Dice Game
+
 A simple and interactive dice game built with React and Vite. Roll the dice and try your luck!
 
 Features
